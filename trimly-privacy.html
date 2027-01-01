@@ -5,21 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <title>Trimly · Privacy Policy</title>
+  <meta name="description" content="How Trimly handles your photos for AI try-ons, how to delete a result, and how advertising IDs are used in versions with ads.">
   <style>
-    :root { color-scheme: light dark; --paper: #faf8f4; --ink: #1a1a18; --text: #4b4840; --gold: #895610; --rule: #d9d3c9 }
+    :root {
+      color-scheme: light dark;
+      --paper: #fcfaf6; --ink: #211f1a; --body: #423e37; --accent: #805113;
+      --note: #675e51; --line: #ded7cb; --tint: #f4ecdf;
+    }
     @media (prefers-color-scheme: dark) {
-      :root { --paper: #111211; --ink: #fffaf3; --text: #d3cec6; --gold: #f3cf94; --rule: #3d3b35 }
+      :root {
+        --paper: #111211; --ink: #fffaf3; --body: #e1dcd5; --accent: #f3cf94;
+        --note: #c3bbae; --line: #3d3b35; --tint: #26221d;
+      }
     }
     * { box-sizing: border-box }
-    body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 system-ui, sans-serif }
-    main { width: min(100%, 740px); margin: auto; padding: clamp(26px, 7vw, 68px) clamp(22px, 6vw, 48px) 50px }
-    header { display: flex; align-items: center; gap: 11px; font-size: 19px; font-weight: 800; letter-spacing: .15em }
-    svg { color: var(--gold) }
-    h1 { margin: clamp(38px, 9vw, 76px) 0 28px; font-size: clamp(36px, 7vw, 56px); line-height: 1.12; letter-spacing: -.045em }
-    section { padding: 25px 0; border-top: 1px solid var(--rule) }
-    h2 { margin: 0; font-size: 21px; line-height: 1.3; color: var(--gold) }
-    p { margin: 8px 0 0; color: var(--text) }
+    body { margin: 0; background: var(--paper); color: var(--body); font: 16px/1.67 system-ui, sans-serif }
+    main { max-width: 760px; margin: auto; padding: 0 clamp(18px, 5vw, 36px) 60px }
+    header { display: flex; align-items: center; gap: 11px; padding: 22px 0; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 20px; font-weight: 800; letter-spacing: .15em }
+    svg, a { color: var(--accent) }
+    a { text-underline-offset: 3px; overflow-wrap: anywhere }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px }
+    h1, h2 { color: var(--ink); font-family: Georgia, serif; line-height: 1.16; text-wrap: balance }
+    h1 { margin: 36px 0 10px; font-size: clamp(33px, 7vw, 52px); letter-spacing: -.025em }
+    h2 { margin: 32px 0 10px; font-size: clamp(23px, 4vw, 27px) }
+    p { margin: 8px 0 14px }
     strong { color: var(--ink); font-weight: 650 }
+    .by { color: var(--note); font-size: 14px }
+    .try-on { margin-top: 26px; padding: clamp(18px, 4vw, 26px); border-radius: 20px; background: var(--tint) }
+    .try-on h2 { margin-top: 0 }
+    footer { margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--line) }
+    footer p { margin-bottom: 0 }
   </style>
 </head>
 <body>
@@ -31,15 +46,42 @@
       </svg>
       TRIMLY
     </header>
-    <h1>Privacy Policy</h1>
-    <section>
-      <h2>AI image generation</h2>
-      <p>Trimly uses <strong>GPT Image 2.6</strong> to generate virtual try-on images from your photo.</p>
-    </section>
-    <section>
-      <h2>Advertising</h2>
-      <p>Trimly needs your <strong>device ID</strong> to show ads.</p>
-    </section>
+    <article>
+      <h1>Privacy Policy</h1>
+      <p class="by">JYCoder &nbsp;·&nbsp; iOS &amp; Android &nbsp;·&nbsp; <time datetime="2027-01-01">January 1, 2027</time></p>
+
+      <section class="try-on">
+        <h2>AI try-on</h2>
+        <p>You can try hairstyles, beards and sideburns on the sample model without uploading a photo. If you take a photo or select one from your library, it stays on your device until you start an AI try-on.</p>
+        <p><strong>When you tap Generate,</strong> Trimly prepares a copy of your photo on your device, removes its EXIF metadata and compresses it. Trimly sends that copy, a reference image of your chosen look and styling instructions over HTTPS to APIKing, an image service operated by Glow Information Technology Limited.</p>
+        <p>The service checks your photo for content safety and uses <strong>GPT Image 2.6</strong> to create a single preview of your chosen look.</p>
+        <p>Your images go directly to APIKing. Trimly keeps no copies on its own servers. APIKing may temporarily store request data, including images, and share it with model providers to process the request. Each provider sets its own retention periods.</p>
+        <a href="https://apiking.ai/privacy" rel="noreferrer">Read APIKing’s privacy policy ↗</a>
+      </section>
+
+      <section>
+        <h2>On your device</h2>
+        <p>Trimly uses your original photo for the before-and-after comparison. Only the generated image and your selected styles are saved in the app’s history on this device.</p>
+        <p>To delete a result, tap the clock and heart icon, open <strong>History</strong>, select the image and tap the trash icon. If you saved a copy to your photo library, you can delete that copy separately in your photos app.</p>
+      </section>
+
+      <section>
+        <h2>Advertising</h2>
+        <p>In versions of Trimly that show ads, advertising partners may use your device’s <strong>advertising ID</strong> to deliver ads, measure how often people see them and detect fraudulent activity. Access depends on your device settings and any required consent.</p>
+        <p>We do not use your photos, style references or generated images for advertising.</p>
+      </section>
+
+      <section>
+        <h2>Your choices</h2>
+        <p><strong>Photo uploads.</strong> On Android, tapping Generate starts a try-on for the selected photo. On iOS, Trimly asks for permission before your first upload. Declining cancels the request. If you allow it, Trimly remembers your choice on that device. You can withdraw permission in the privacy notice on the photo selection screen.</p>
+        <p><strong>Device settings.</strong> You can manage camera and photo access in your device settings. On Android, open Ads settings to <a href="https://support.google.com/googleplay/android-developer/answer/6048248?hl=en" rel="noreferrer">reset or delete your advertising ID</a>. On iOS, open Privacy &amp; Security → Tracking to <a href="https://support.apple.com/en-us/102420" rel="noreferrer">manage tracking permissions</a>.</p>
+      </section>
+
+      <footer>
+        <strong>Privacy requests &amp; support</strong>
+        <p>For questions or deletion requests about your photos or advertising ID, email <a href="mailto:jiiiszha@gmail.com?subject=Trimly%20Privacy">jiiiszha@gmail.com</a>. Please do not attach your photos.</p>
+      </footer>
+    </article>
   </main>
 </body>
 </html>
