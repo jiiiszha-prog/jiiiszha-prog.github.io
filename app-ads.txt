@@ -1,5 +1,5 @@
 google.com, pub-1992735256311200, DIRECT, f08c47fec0942fa0
-OwnerDomain=jiiiszha-prog.github.io
+OwnerDomain=cas.ai
 adcolony.com, 0a0f72cd66122f31, RESELLER, 1ad675c9de6b5176
 adcolony.com, 801e49d1be83b5f9, RESELLER, 1ad675c9de6b5176
 adelement.com, 30167, RESELLER
@@ -1415,6 +1415,7 @@ facebook.com, 1411794023720440, DIRECT, c3e20eee3f780d68
 # === CAS official sellers ===
 # CAS.ai Updated Nov 05, 2026
 cas.ai, 922e6092, DIRECT
+cas.ai, 9dc01738-48e6-4913-aa9d-77ac15af62b2, DIRECT
 #=== GoogleAds Apr 27, 2026
 google.com, pub-1022958838828668, DIRECT, f08c47fec0942fa0
 google.com, pub-1666359843582959, DIRECT, f08c47fec0942fa0
